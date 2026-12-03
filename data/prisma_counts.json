@@ -1,9 +1,9 @@
 {
-  "records_identified": 74322,
-  "after_dedupe": 73692,
-  "already_in_smash_bio": 95,
-  "after_rule_screen": 5868,
-  "llm_include_any": 2898,
-  "experiment_only_handed_back": 803,
-  "after_llm_screen": 2094
+  "records_identified": 82610,
+  "after_dedupe": 80734,
+  "already_in_smash_bio": 105,
+  "after_rule_screen": 6397,
+  "llm_include_any": 3132,
+  "experiment_only_handed_back": 889,
+  "after_llm_screen": 2242
 }
