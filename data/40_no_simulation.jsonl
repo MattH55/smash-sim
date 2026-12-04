@@ -356,3 +356,19 @@
 {"doi": "10.1002/smll.202514267", "title": "Mapping the Conformational Landscape of DNA Minicircles Through Atomic Force Microscopy and Shape Space Analysis", "llm_category": "sim_exp_comparison"}
 {"doi": "10.1039/c7nr00198c", "title": "Hydrophilicities of amylose and natural cellulose are regulated by the linkage between sugar rings", "llm_category": "sim_exp_comparison"}
 {"doi": "10.7554/elife.32354", "title": "Mechanochemical coupling and bi-phasic force-velocity dependence in the ultra-fast ring ATPase SpoIIIE", "llm_category": "analytical_model"}
+{"doi": "10.1134/s0022093021050112", "title": "Integrated Computational Discovery and Evaluation of Vigabatrin-Similar Compounds as Potential VGAT-Targeting Candidates.", "llm_category": "pulling_simulation"}
+{"doi": "10.1021/jacs.5c08484", "title": "Interplay between β-Chitin Nanocrystal Supramolecular Architecture and Water Structuring: Insights from Three-Dimensional Atomic force Microscopy Measurements and Molecular Dynamics Simulations", "llm_category": "sim_exp_comparison"}
+{"doi": "10.1021/acsami.5c11718", "title": "Visualizing Molecular-Scale 3D Distributions of Ionic Liquids in Electric Double-Layer Capacitor by 3D Scanning Force Microscopy with Variable Tip/Sample Bias Voltages", "llm_category": "sim_exp_comparison"}
+{"doi": "10.1039/d0na00138d", "title": "Mechanistic insight into biopolymer induced iron oxide mineralization through quantification of molecular bonding", "llm_category": "sim_exp_comparison"}
+{"doi": "10.1103/physrevlett.122.116001", "title": "Atomic-Level Viscosity Distribution in the Hydration Layer", "llm_category": "sim_exp_comparison"}
+{"doi": "10.1021/acs.energyfuels.2c02052", "title": "Molecular Resolution Imaging of Adsorption of Dodecane on a Lignite Surface by Frequency Modulation AFM", "llm_category": "sim_exp_comparison"}
+{"doi": "10.1101/2022.11.05.515302", "title": "Keratin filament mechanics and energy dissipation are determined by metal-like plasticity", "llm_category": "sim_exp_comparison"}
+{"doi": "10.1021/acs.jpclett.9b03874", "title": "Atomic-Scale Three-Dimensional Local Solvation Structures of Ionic Liquids", "llm_category": "sim_exp_comparison"}
+{"doi": "10.1021/jp4106647", "title": "Understanding the Interface of Liquids with an Organic Crystal Surface from Atomistic Simulations and AFM Experiments", "llm_category": "sim_exp_comparison"}
+{"doi": "10.3390/nano12030526", "title": "Quantitative Elasticity of Flexible Polymer Chains Using Interferometer-Based AFM", "llm_category": "pulling_simulation"}
+{"doi": "10.1016/j.jmb.2017.07.022", "title": "Exploring the Denatured State Ensemble by Single-Molecule Chemo-Mechanical Unfolding: The Effect of Force, Temperature, and Urea", "llm_category": "pulling_simulation"}
+{"doi": "10.1093/nar/gkv055", "title": "Effects of physiological self-crowding of DNA on shape and biological properties of DNA molecules with various levels of supercoiling", "llm_category": "pulling_simulation"}
+{"doi": "10.1117/12.3113626", "title": "ASAP (AFM simulation and analysis pipeline): a unified deep learning framework for simulation, quality control, and segmentation in atomic force microscopy", "llm_category": "pulling_simulation"}
+{"doi": "10.1021/acs.jpca.6b11414", "title": "Depolymerization Pathways for Branching Lignin Spirodienone Units Revealed with ab Initio Steered Molecular Dynamics.", "llm_category": "pulling_simulation"}
+{"doi": "10.1098/rsfs.2011.0101", "title": "On the topology of chromatin fibres", "llm_category": "analytical_model"}
+{"doi": "10.1103/physrevb.70.012303", "title": "Interpretation of frequency modulation atomic force microscopy in terms of fractional calculus", "llm_category": "analytical_model"}

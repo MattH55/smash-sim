@@ -900,3 +900,12 @@
 {"sim_id": "SIMX-001646", "smfs_id": "SMFS-003194", "how": "cited_doi", "rank": -1, "geometry_match": null}
 {"sim_id": "SIMX-001647", "smfs_id": "SMFS-003194", "how": "cited_doi", "rank": -1, "geometry_match": null}
 {"sim_id": "SIMX-001656", "smfs_id": "SMFS-007093", "how": "cited_doi", "rank": -1, "geometry_match": null}
+{"sim_id": "SIMX-001760", "smfs_id": null, "exp_doi": "10.1038/ncomms2111", "how": "cited_doi_unindexed", "rank": 0, "geometry_match": null}
+{"sim_id": "SIMX-001761", "smfs_id": "SMFS-003621", "how": "cited_doi", "rank": -1, "geometry_match": null}
+{"sim_id": "SIMX-001761", "smfs_id": "SMFS-003375", "how": "cited_doi", "rank": -1, "geometry_match": null}
+{"sim_id": "SIMX-001764", "smfs_id": null, "exp_doi": "10.1038/s41467-019-11930-2", "how": "cited_doi_unindexed", "rank": 0, "geometry_match": null}
+{"sim_id": "SIMX-001773", "smfs_id": null, "exp_doi": "10.1021/acsnano.8b07513", "how": "cited_doi_unindexed", "rank": 0, "geometry_match": null}
+{"sim_id": "SIMX-001783", "smfs_id": null, "exp_doi": "10.1021/acs.macromol.1c00474", "how": "cited_doi_unindexed", "rank": 0, "geometry_match": null}
+{"sim_id": "SIMX-001806", "smfs_id": null, "exp_doi": "10.1103/physreve.66.031601", "how": "cited_doi_unindexed", "rank": 0, "geometry_match": null}
+{"sim_id": "SIMX-001838", "smfs_id": "SMFS-002129", "how": "cited_doi", "rank": -1, "geometry_match": null}
+{"sim_id": "SIMX-001842", "smfs_id": "SMFS-004449", "how": "cited_doi", "rank": -1, "geometry_match": null}
