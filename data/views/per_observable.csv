@@ -1,7 +1,7 @@
 match_level,EXT,EXT,EXT,EXT,H2H,H2H,H2H,H2H,PRED,PRED,PRED,QUAL,QUAL,QUAL,QUAL,UNTESTED,n,frac_agree,n_H2H
 verdict,agree,disagree,partial,untested,agree,disagree,partial,untested,agree,disagree,untested,agree,disagree,partial,untested,untested,,,
 observable,,,,,,,,,,,,,,,,,,,
-rupture_force,105,9,20,2,103,5,14,1,2,0,0,161,8,19,3,13,465,0.8,123
+rupture_force,106,9,20,2,103,5,14,1,2,0,0,161,8,19,3,13,466,0.8,123
 pathway_order,6,1,1,0,35,1,1,0,4,0,3,254,5,51,8,14,384,0.78,37
 other,15,0,4,1,30,0,3,2,5,0,1,134,3,13,0,16,227,0.81,35
 dG_unfold,8,1,1,0,10,1,0,1,0,0,0,30,4,12,0,1,69,0.7,12
