@@ -2,9 +2,9 @@ class_id,A-entropic,A-enthalpic,A-cooperative,B-single,B-series,B-parallel,B-cro
 AA-EXP,0,165,0,683,104,55,19,31
 AA-IMP,0,7,0,18,2,0,0,0
 AA-ENH,0,13,0,105,6,2,0,4
-CG-GO,0,36,0,54,31,8,1,15
+CG-GO,0,36,0,55,31,8,1,15
 CG-SOP,0,11,0,7,8,0,0,2
-CG-ISING,0,8,0,9,8,1,0,1
+CG-ISING,0,9,0,9,9,1,0,1
 CG-OXDNA,0,11,0,3,8,0,0,1
 CG-TIS,0,4,0,2,1,0,0,1
 CG-HIRE,0,0,0,0,0,0,0,0
