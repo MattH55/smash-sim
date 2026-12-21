@@ -1,7 +1,7 @@
 direction,agree,disagree,partial,untested
 exp_falsifies_model,0,11,0,0
 exp_parameterizes_model,73,0,2,0
-exp_validates_sim,788,40,146,15
+exp_validates_sim,789,40,146,15
 model_reduces_sim,39,2,3,2
 mutual,179,1,17,0
 sim_predicts_exp,42,2,5,56
