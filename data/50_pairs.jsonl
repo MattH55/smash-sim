@@ -910,3 +910,6 @@
 {"sim_id": "SIMX-001838", "smfs_id": "SMFS-002129", "how": "cited_doi", "rank": -1, "geometry_match": null}
 {"sim_id": "SIMX-001842", "smfs_id": "SMFS-004449", "how": "cited_doi", "rank": -1, "geometry_match": null}
 {"sim_id": "SIMX-001851", "smfs_id": "SMFS-007063", "how": "cited_doi", "rank": -1, "geometry_match": null}
+{"sim_id": "SIMX-001853", "smfs_id": "SMFS-007633", "how": "cited_doi", "rank": -1, "geometry_match": null}
+{"sim_id": "SIMX-001853", "smfs_id": "SMFS-007634", "how": "cited_doi", "rank": -1, "geometry_match": null}
+{"sim_id": "SIMX-001853", "smfs_id": null, "exp_doi": "10.1126/science.276.5315.1109", "how": "cited_doi_unindexed", "rank": 0, "geometry_match": null}

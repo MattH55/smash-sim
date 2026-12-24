@@ -6,7 +6,7 @@ AN-BOND,Single-bond rupture kinetics (Bell,419,419,265,DNA;RNA;other;protein;pro
 AN-CLUSTER,Bond-cluster / load-sharing models (parallel,2,2,2,other,parallel;unknown,,0.0003–0.0003,,,,0,1,0,0.0,0.0
 AN-NEQ,Nonequilibrium work and landscape reconstruction (Jarzynski,9,9,9,RNA;other,homopolymer;ligand-pocket;series;unknown,4e-07–4e-07,6e+03–6e+03,,,,0,7,2,0.0,0.11
 AN-POLY,Polymer elasticity (WLC,66,66,51,DNA;RNA;other;polysaccharide;protein;protein-NA,cross;homopolymer;ligand-pocket;mixed;parallel;series;unknown,1e-06–2e-05,5.5–5.5,0.25–65,1e+02–5e+02,,2,34,20,0.06,0.09
-CG-GO,Structure-based Go (Calpha or heavier),116,110,90,RNA;other;protein;protein-NA;protein-protein,cross;homopolymer;ligand-pocket;mixed;parallel;series;unknown,1.2e-08–7e+06,,0.35–4.8e+04,1.6e+04–1.4e+05,36–36,14,71,83,0.31,0.53
+CG-GO,Structure-based Go (Calpha or heavier),117,111,90,RNA;other;protein;protein-NA;protein-protein,cross;homopolymer;ligand-pocket;mixed;parallel;series;unknown,1.2e-08–7e+06,,0.35–4.8e+04,1.6e+04–1.4e+05,36–36,14,71,84,0.31,0.54
 CG-ISING,Ising-like binary-variable Go (WSME type),22,21,20,DNA;RNA;other;protein;protein-NA,cross;homopolymer;mixed;parallel;series;unknown,1.2e-08–1.5e-06,,0.4–30,23–1e+04,,1,8,12,0.18,0.5
 CG-MARTINI,Martini / GoMartini,34,34,31,DNA;other;protein;protein-protein,cross;homopolymer;ligand-pocket;mixed;parallel;series;unknown,5e-08–5e+03,,62–1.7e+03,4.1e+03–2.6e+05,,6,16,9,0.03,0.32
 CG-OTHER-NA,Other NA coarse-grained (3SPN,1,1,1,other,unknown,,,,,,0,1,0,0.0,1.0
